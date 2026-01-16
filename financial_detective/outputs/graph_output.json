@@ -1,0 +1,1882 @@
+{
+  "metadata": {
+    "timestamp": "2026-01-14T17:05:26.140061",
+    "model": "llama3.2",
+    "passes_completed": [
+      "entity_extraction",
+      "coreference_resolution",
+      "entity_deduplication"
+    ]
+  },
+  "statistics": {
+    "entity_count": 20,
+    "relationship_count": 246,
+    "extraction_time_seconds": 2520.9249291419983
+  },
+  "entities": [
+    {
+      "id": "e1",
+      "name": "Reliance Industries Limited",
+      "type": "COMPANY",
+      "source_chunk": 0,
+      "confidence": "medium"
+    },
+    {
+      "id": "e2",
+      "name": "Revenue: $50 billion",
+      "type": "DOLLAR_AMOUNT",
+      "source_chunk": 0,
+      "confidence": "medium"
+    },
+    {
+      "id": "e3",
+      "name": "Reliance Retail",
+      "type": "SUBSIDIARY",
+      "source_chunk": 0,
+      "confidence": "medium"
+    },
+    {
+      "id": "e4",
+      "name": "15% growth",
+      "type": "PERCENTAGE",
+      "source_chunk": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "e5",
+      "name": "Currency fluctuation risk",
+      "type": "RISK",
+      "source_chunk": 0,
+      "confidence": "high"
+    },
+    {
+      "id": "e6",
+      "name": "Regulatory changes",
+      "type": "RISK",
+      "source_chunk": 4,
+      "confidence": "very_high"
+    },
+    {
+      "id": "e6",
+      "name": "Mukesh Ambani",
+      "type": "PERSON",
+      "source_chunk": 0,
+      "confidence": "very_high"
+    },
+    {
+      "id": "e6",
+      "name": "Middle East market",
+      "type": "GEOGRAPHY",
+      "source_chunk": 1,
+      "confidence": "very_high"
+    },
+    {
+      "id": "e4",
+      "name": "India",
+      "type": "GEOGRAPHY",
+      "source_chunk": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "e5",
+      "name": "Middle East",
+      "type": "GEOGRAPHY",
+      "source_chunk": 2,
+      "confidence": "high"
+    },
+    {
+      "id": "e6",
+      "name": "Africa",
+      "type": "GEOGRAPHY",
+      "source_chunk": 2,
+      "confidence": "very_high"
+    },
+    {
+      "id": "e7",
+      "name": "Southeast Asia",
+      "type": "GEOGRAPHY",
+      "source_chunk": 2,
+      "confidence": "very_high"
+    },
+    {
+      "id": "e9",
+      "name": "Indian telecom market",
+      "type": "GEOGRAPHY",
+      "source_chunk": 7,
+      "confidence": "medium"
+    },
+    {
+      "id": "e7",
+      "name": "Jio 5G",
+      "type": "PRODUCT",
+      "source_chunk": 1,
+      "confidence": "very_high"
+    },
+    {
+      "id": "e8",
+      "name": "Petrochemicals division",
+      "type": "PRODUCT",
+      "source_chunk": 1,
+      "confidence": "high"
+    },
+    {
+      "id": "e8",
+      "name": "Petrochemicals business",
+      "type": "PRODUCT",
+      "source_chunk": 4,
+      "confidence": "high"
+    },
+    {
+      "id": "e10",
+      "name": "Petrochemicals",
+      "type": "PRODUCT",
+      "source_chunk": 7,
+      "confidence": "medium"
+    },
+    {
+      "id": "e7",
+      "name": "Jio Platforms",
+      "type": "PRODUCT",
+      "source_chunk": 12,
+      "confidence": "very_high"
+    },
+    {
+      "id": "e4",
+      "name": "Jio 5G services",
+      "type": "PRODUCT",
+      "source_chunk": 13,
+      "confidence": "high"
+    },
+    {
+      "id": "e7",
+      "name": "Renewable energy sector",
+      "type": "PRODUCT",
+      "source_chunk": 13,
+      "confidence": "very_high"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "high",
+      "source_chunk": 0
+    },
+    {
+      "source": "e1",
+      "target": "e4",
+      "type": "HAS_PERCENTAGE",
+      "confidence": "high",
+      "source_chunk": 0
+    },
+    {
+      "source": "e1",
+      "target": "e7",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 0
+    },
+    {
+      "source": "e7",
+      "target": "e1",
+      "type": "SUBSIDIARY_OF",
+      "confidence": "high",
+      "source_chunk": 0
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "high",
+      "source_chunk": 2
+    },
+    {
+      "source": "e1",
+      "target": "e7",
+      "type": "OPERATES_IN",
+      "confidence": "high",
+      "source_chunk": 2
+    },
+    {
+      "source": "e4",
+      "target": "e7",
+      "type": "SUBSIDIARY_OF",
+      "confidence": "high",
+      "source_chunk": 2
+    },
+    {
+      "source": "e4",
+      "target": "e10",
+      "type": "SUBSIDIARY_OF",
+      "confidence": "high",
+      "source_chunk": 2
+    },
+    {
+      "source": "e4",
+      "target": "e7",
+      "type": "SUBSIDIARY_OF",
+      "confidence": "high",
+      "source_chunk": 2
+    },
+    {
+      "source": "e7",
+      "target": "e1",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 2
+    },
+    {
+      "source": "e9",
+      "target": "e1",
+      "type": "MANAGES",
+      "confidence": "high",
+      "source_chunk": 2
+    },
+    {
+      "source": "e7",
+      "target": "e1",
+      "type": "PRODUCES",
+      "confidence": "high",
+      "source_chunk": 2
+    },
+    {
+      "source": "e2",
+      "target": "e1",
+      "type": "HAS_REVENUE",
+      "confidence": "high",
+      "source_chunk": 2
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "high",
+      "source_chunk": 4
+    },
+    {
+      "source": "e1",
+      "target": "e7",
+      "type": "OPERATES_IN",
+      "confidence": "high",
+      "source_chunk": 4
+    },
+    {
+      "source": "e1",
+      "target": "e4",
+      "type": "HAS_PERCENTAGE",
+      "confidence": "high",
+      "source_chunk": 4
+    },
+    {
+      "source": "e1",
+      "target": "e7",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 4
+    },
+    {
+      "source": "e1",
+      "target": "e10",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 4
+    },
+    {
+      "source": "e7",
+      "target": "e1",
+      "type": "MANAGES",
+      "confidence": "high",
+      "source_chunk": 4
+    },
+    {
+      "source": "e7",
+      "target": "e1",
+      "type": "PRODUCES",
+      "confidence": "high",
+      "source_chunk": 4
+    },
+    {
+      "source": "e9",
+      "target": "e1",
+      "type": "OPERATES_IN",
+      "confidence": "high",
+      "source_chunk": 4
+    },
+    {
+      "source": "e1",
+      "target": "e7",
+      "type": "MANAGES",
+      "confidence": "high",
+      "source_chunk": 5
+    },
+    {
+      "source": "e7",
+      "target": "e7",
+      "type": "OPERATES_IN",
+      "confidence": "high",
+      "source_chunk": 5
+    },
+    {
+      "source": "e4",
+      "target": "e2",
+      "type": "HAS_PERCENTAGE",
+      "confidence": "high",
+      "source_chunk": 5
+    },
+    {
+      "source": "e7",
+      "target": "e1",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 5
+    },
+    {
+      "source": "e7",
+      "target": "e1",
+      "type": "MANAGES",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e7",
+      "target": "e4",
+      "type": "HAS_PERCENTAGE",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e7",
+      "target": "e7",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e7",
+      "target": "e10",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e1",
+      "target": "e7",
+      "type": "SUBSIDIARY_OF",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e1",
+      "target": "e4",
+      "type": "HAS_PERCENTAGE",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e1",
+      "target": "e7",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e1",
+      "target": "e10",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e7",
+      "target": "e4",
+      "type": "HAS_PERCENTAGE",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e7",
+      "target": "e7",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e7",
+      "target": "e10",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 6
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "high",
+      "source_chunk": 7
+    },
+    {
+      "source": "e1",
+      "target": "e7",
+      "type": "OPERATES_IN",
+      "confidence": "high",
+      "source_chunk": 7
+    },
+    {
+      "source": "e1",
+      "target": "e4",
+      "type": "HAS_PERCENTAGE",
+      "confidence": "high",
+      "source_chunk": 7
+    },
+    {
+      "source": "e1",
+      "target": "e7",
+      "type": "FACES_RISK",
+      "confidence": "high",
+      "source_chunk": 7
+    },
+    {
+      "source": "e10",
+      "target": "e1",
+      "type": "OPERATES_IN",
+      "confidence": "high",
+      "source_chunk": 7
+    },
+    {
+      "source": "e7",
+      "target": "e1",
+      "type": "MANAGES",
+      "confidence": "high",
+      "source_chunk": 7
+    },
+    {
+      "source": "e7",
+      "target": "e1",
+      "type": "PRODUCES",
+      "confidence": "high",
+      "source_chunk": 7
+    },
+    {
+      "source": "e9",
+      "target": "e1",
+      "type": "OPERATES_IN",
+      "confidence": "high",
+      "source_chunk": 7
+    },
+    {
+      "source": "e10",
+      "target": "e1",
+      "type": "PRODUCES",
+      "confidence": "high",
+      "source_chunk": 7
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "high",
+      "source_chunk": 11
+    },
+    {
+      "source": "e1",
+      "target": "e7",
+      "type": "OPERATES_IN",
+      "confidence": "high",
+      "source_chunk": 11
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e1",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    },
+    {
+      "source": "e7",
+      "target": "e2",
+      "type": "HAS_REVENUE",
+      "confidence": "low",
+      "extraction_method": "pattern_fallback"
+    }
+  ]
+}

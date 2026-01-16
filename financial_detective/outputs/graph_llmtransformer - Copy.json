@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "extraction_method": "LLMGraphTransformer",
+    "model": "llama3.2",
+    "timestamp": "2026-01-16T11:37:50.496107",
+    "source": "Reliance Annual Report Pages 41-45"
+  },
+  "nodes": [
+    {
+      "id": "Reliance Industries Limited",
+      "name": "Reliance Industries Limited",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Jio-Bp",
+      "name": "Jio-Bp",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Kg-D6",
+      "name": "Kg-D6",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Cbm Field",
+      "name": "Cbm Field",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Nikhil R. Meswani",
+      "name": "Nikhil R. Meswani",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Isha M. Ambani",
+      "name": "Isha M. Ambani",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Haigreve Khaitan",
+      "name": "Haigreve Khaitan",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Yasir Othman H. Al Rumayyan",
+      "name": "Yasir Othman H. Al Rumayyan",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "P.M.S. Prasad",
+      "name": "P.M.S. Prasad",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Hital R. Meswani",
+      "name": "Hital R. Meswani",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Anant M. Ambani",
+      "name": "Anant M. Ambani",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Nita M. Ambani",
+      "name": "Nita M. Ambani",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Deloitte Haskins & Sells Llp",
+      "name": "Deloitte Haskins & Sells Llp",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Chaturvedi & Shah Llp",
+      "name": "Chaturvedi & Shah Llp",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Kiran J. Mehta & Co.",
+      "name": "Kiran J. Mehta & Co.",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Diwanji & Co.",
+      "name": "Diwanji & Co.",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Suresh Damodar Shenoy",
+      "name": "Suresh Damodar Shenoy",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Shome & Banerjee",
+      "name": "Shome & Banerjee",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "V. Kumar & Associates",
+      "name": "V. Kumar & Associates",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Raminder Singh Gujral",
+      "name": "Raminder Singh Gujral",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "K. V. Chowdary",
+      "name": "K. V. Chowdary",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Shumeet Banerji",
+      "name": "Shumeet Banerji",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Arundhati Bhattacharya",
+      "name": "Arundhati Bhattacharya",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Srikanth Venkatachari",
+      "name": "Srikanth Venkatachari",
+      "type": "UNKNOWN",
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Jio-Bp",
+      "type": "PARTNERS_WITH",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Kg-D6",
+      "type": "PRODUCES",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Cbm Field",
+      "type": "PRODUCES",
+      "properties": {}
+    },
+    {
+      "source": "Nikhil R. Meswani",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Isha M. Ambani",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Haigreve Khaitan",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Yasir Othman H. Al Rumayyan",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "P.M.S. Prasad",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Hital R. Meswani",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Anant M. Ambani",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Nita M. Ambani",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Deloitte Haskins & Sells Llp",
+      "target": "Reliance Industries Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Chaturvedi & Shah Llp",
+      "target": "Reliance Industries Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Kiran J. Mehta & Co.",
+      "target": "Reliance Industries Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Diwanji & Co.",
+      "target": "Reliance Industries Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Suresh Damodar Shenoy",
+      "target": "Reliance Industries Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Shome & Banerjee",
+      "target": "Reliance Industries Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "V. Kumar & Associates",
+      "target": "Reliance Industries Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Raminder Singh Gujral",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "K. V. Chowdary",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Shumeet Banerji",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Arundhati Bhattacharya",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Srikanth Venkatachari",
+      "target": "Reliance Industries Limited",
+      "type": "EMPLOYS",
+      "properties": {}
+    }
+  ]
+}

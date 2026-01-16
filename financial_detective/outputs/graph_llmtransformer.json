@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "extraction_method": "LLMGraphTransformer",
+    "model": "llama3.2",
+    "timestamp": "2026-01-16T13:24:28.103328",
+    "source": "Reliance Annual Report Pages 41-45"
+  },
+  "nodes": [
+    {
+      "id": "Reliance Industries Limited",
+      "name": "Reliance Industries Limited",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Nikhil R. Meswani",
+      "name": "Nikhil R. Meswani",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Isha M. Ambani",
+      "name": "Isha M. Ambani",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Haigreve Khaitan",
+      "name": "Haigreve Khaitan",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Yasir Othman H. Al Rumayyan",
+      "name": "Yasir Othman H. Al Rumayyan",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "P.M.S. Prasad",
+      "name": "P.M.S. Prasad",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Hital R. Meswani",
+      "name": "Hital R. Meswani",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Anant M. Ambani",
+      "name": "Anant M. Ambani",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Dr. K.R. Chandratre",
+      "name": "Dr. K.R. Chandratre",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Deloitte Haskins & Sells Llp",
+      "name": "Deloitte Haskins & Sells Llp",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Chaturvedi & Shah Llp",
+      "name": "Chaturvedi & Shah Llp",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Kiran J. Mehta & Co.",
+      "name": "Kiran J. Mehta & Co.",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Diwanji & Co.",
+      "name": "Diwanji & Co.",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "K.G. Goyal & Associates",
+      "name": "K.G. Goyal & Associates",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "V.J. Talati & Co.",
+      "name": "V.J. Talati & Co.",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Suresh Damodar Shenoy",
+      "name": "Suresh Damodar Shenoy",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Shome & Banerjee",
+      "name": "Shome & Banerjee",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Dilip M Malkar & Co.",
+      "name": "Dilip M Malkar & Co.",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Reliance Foundation",
+      "name": "Reliance Foundation",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Jio Platforms Limited",
+      "name": "Jio Platforms Limited",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Reliance Jio Infocomm Limited",
+      "name": "Reliance Jio Infocomm Limited",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Reliance Retail Ventures Limited",
+      "name": "Reliance Retail Ventures Limited",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Reliance Retail Limited",
+      "name": "Reliance Retail Limited",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Reliance Global Energy Services (Singapore) Pte. Limited",
+      "name": "Reliance Global Energy Services (Singapore) Pte. Limited",
+      "type": "UNKNOWN",
+      "properties": {}
+    },
+    {
+      "id": "Reliance International Limited",
+      "name": "Reliance International Limited",
+      "type": "UNKNOWN",
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Nikhil R. Meswani",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Isha M. Ambani",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Haigreve Khaitan",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Yasir Othman H. Al Rumayyan",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "P.M.S. Prasad",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Hital R. Meswani",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Anant M. Ambani",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Dr. K.R. Chandratre",
+      "type": "EMPLOYS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Deloitte Haskins & Sells Llp",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Chaturvedi & Shah Llp",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Kiran J. Mehta & Co.",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Diwanji & Co.",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "K.G. Goyal & Associates",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "V.J. Talati & Co.",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Suresh Damodar Shenoy",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Shome & Banerjee",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Dilip M Malkar & Co.",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Reliance Foundation",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Jio Platforms Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Reliance Jio Infocomm Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Reliance Retail Ventures Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Reliance Retail Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Reliance Global Energy Services (Singapore) Pte. Limited",
+      "type": "OWNS",
+      "properties": {}
+    },
+    {
+      "source": "Reliance Industries Limited",
+      "target": "Reliance International Limited",
+      "type": "OWNS",
+      "properties": {}
+    }
+  ]
+}

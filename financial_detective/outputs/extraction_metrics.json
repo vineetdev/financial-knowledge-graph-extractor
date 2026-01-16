@@ -1,0 +1,71 @@
+{
+  "entity_statistics": {
+    "total_entities": 20,
+    "by_type": {
+      "COMPANY": 1,
+      "DOLLAR_AMOUNT": 1,
+      "SUBSIDIARY": 1,
+      "PERCENTAGE": 1,
+      "RISK": 2,
+      "PERSON": 1,
+      "GEOGRAPHY": 6,
+      "PRODUCT": 7
+    },
+    "by_confidence": {
+      "medium": 5,
+      "high": 7,
+      "very_high": 8
+    }
+  },
+  "relationship_statistics": {
+    "total_relationships": 246,
+    "by_type": {
+      "HAS_REVENUE": 205,
+      "HAS_PERCENTAGE": 7,
+      "FACES_RISK": 12,
+      "SUBSIDIARY_OF": 5,
+      "OPERATES_IN": 8,
+      "MANAGES": 5,
+      "PRODUCES": 4
+    },
+    "by_confidence": {
+      "high": 48,
+      "low": 198
+    }
+  },
+  "graph_statistics": {
+    "nodes": 6,
+    "edges": 15,
+    "density": 0.5,
+    "is_connected": true,
+    "number_of_components": 1
+  },
+  "top_entities": {
+    "by_degree": [
+      {
+        "id": "e1",
+        "degree": 8
+      },
+      {
+        "id": "e7",
+        "degree": 8
+      },
+      {
+        "id": "e4",
+        "degree": 5
+      },
+      {
+        "id": "e2",
+        "degree": 4
+      },
+      {
+        "id": "e10",
+        "degree": 4
+      },
+      {
+        "id": "e9",
+        "degree": 1
+      }
+    ]
+  }
+}
